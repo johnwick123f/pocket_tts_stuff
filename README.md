@@ -1,6 +1,6 @@
 # VelvetVoice
 
-VelvetVoice is a lightweight, high-speed Text-to-Speech model built on a 1-step flow-matching architecture. It supports voice cloning, text-prompted voice generation, complex text normalization, and low-latency streaming.
+VelvetVoice is a lightweight, high-speed Text-to-Speech model built on a 1-step flow-matching architecture. It supports voice cloning, low-latency streaming along with unique features such as text-prompted voice generation, complex text normalization.
 
 
 
@@ -22,9 +22,15 @@ https://github.com/user-attachments/assets/d59fb89f-ee74-4eb5-9347-d67fc9ef99d0
 Install VelvetVoice directly from GitHub:
 
 ```bash
-pip install velvet_tts
+pip install git+https://github.com/johnwick123f/pocket_tts_stuff.git
 ```
 
+If you plan to use text-normalizer on GPU, you should also install the appropriate llama-cpp-python wheel according to your cuda version.
+
+```
+pip install llama-cpp-python \
+  --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/<cuda-version>
+```
 
 
 ## Quick Start
@@ -49,6 +55,7 @@ Check information/characters.txt for the full list of built-in voices.
 text = "Hey, this is VelvetVoice!"
 voice_name = "anna"
 
+## Saves to output_path, returns audio.waveform and audio.sampling_rate as well.
 audio = velvet.gen(text, voice=voice_name, output_path="output.wav")
 ```
 
@@ -85,21 +92,11 @@ normalized_text = velvet.normalize(text)
 audio = velvet.gen(normalized_text, voice=voice_name, output_path="output_complex.wav")
 ```
 
-#### 6. Low-Latency Streaming
-
-Works with any of the voice modes above.
-
-```python
-prompt = "Hello. The stars look beautiful tonight."
-voice = "anna"
-
-for audio_chunk in velvet.stream(prompt, voice=voice, chunk_frames=4):
-    print(audio_chunk.shape, velvet.stream_sample_rate)  # Always 24000 Hz
-```
+Check out [advanced_usage.md](https://github.com/johnwick123f/pocket_tts_stuff/blob/2d08489cfeb63b97a5bb3ea4d74ff80cb7505f2a/information/advanced_usage.md) for fast streaming generation, batch generation, and more.
 
 ## Tips
 - Please use at minimum a 3 second audio file for voice cloning.
-- Check out /information folder. There are lots of information about control.
+- Check out [information](https://github.com/johnwick123f/pocket_tts_stuff/tree/2d08489cfeb63b97a5bb3ea4d74ff80cb7505f2a/information) folder. There is lots of information about control, advanced usage, and more.
 - To improve speed and quality if you are using GPU, try utilizing batch feature. Significantly increases speed. 
 
 
