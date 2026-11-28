@@ -61,13 +61,19 @@ audio = velvet.gen(text, voice=voice_name, output_path="output.wav")
 
 #### 3. Text-Prompted Voice Generation
 
-Check information/character_creation.txt for details on crafting voice prompts.
+Check [information/character_creation.txt](https://github.com/johnwick123f/pocket_tts_stuff/blob/8419511093c24197031ea07a7967fb4917e94690/information/character_creation.md) for details on crafting voice prompts.
 
 ```python
 text = "Hey, this is a scary zombie."
 description = "A scary dangerous zombie voice."
 
-control_voice = velvet.generate_voice(description=description, speed=1.0)
+control_voice = velvet.generate_voice(
+    description=description,
+    #speed=1.0 ## Should be around 0.5-1.5, higher is more speed.
+    #pitch=0.0, ## Should be around -4 to 4, higher is higher pitch.
+    #emotion='', ## Should be one of these: calm, happy, sad, angry, fearful, surprise, disgust.
+    #gender='', ## Should be male or female.
+)
 audio = velvet.gen(text, voice=control_voice, output_path="output_zombie.wav")
 ```
 
