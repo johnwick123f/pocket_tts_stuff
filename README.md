@@ -1,6 +1,6 @@
 # VelvetVoice
 
-VelvetVoice is a lightweight, high-speed Text-to-Speech model built on a 1-step flow-matching architecture. It supports voice cloning, low-latency streaming along with unique features such as text-prompted voice generation, complex text normalization.
+VelvetVoice is a lightweight, high-speed Text-to-Speech model built on a 1-step flow-matching architecture. It supports voice cloning, low-latency streaming along with unique features such as text-prompted voice generation and complex text normalization.
 
 
 
