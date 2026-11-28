@@ -8,7 +8,7 @@ from .text_normalizer.model_cpp import SpeechTextNormalizer
 from . import controls as control
 
 class VelvetVoice:
-    REPO_ID = "YaTharThShaRma999/tts_test"
+    REPO_ID = "YatharthS/VelvetVoice"
 
     HF_FILES = {
         "small": "tts_backbone/velvet_small.pt",
