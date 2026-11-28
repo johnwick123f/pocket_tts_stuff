@@ -55,8 +55,11 @@ Check information/characters.txt for the full list of built-in voices.
 text = "Hey, this is VelvetVoice!"
 voice_name = "anna"
 
-## Saves to output_path, returns audio.waveform and audio.sampling_rate as well.
+## Saves to output_path
 audio = velvet.gen(text, voice=voice_name, output_path="output.wav")
+
+# audio_array = audio.waveforms[0]
+# audio_sr = audio.sampling_rate
 ```
 
 #### 3. Text-Prompted Voice Generation
