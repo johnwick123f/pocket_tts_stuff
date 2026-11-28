@@ -136,7 +136,7 @@ A: Although VelvetVoice is already very efficient, there are several parts to op
   
 ## Final Notes
 
-The model and code are licensed under the CC-BY-4.0 license permitting research, personal, and commercial uses given attribution. See LICENSE for details.
+The model and code are licensed under the CC-BY-4.0 and Apache 2.0 license respectively, they permit research, personal, and commercial uses given attribution. See LICENSE for details.
 
 Stars/Likes would be appreciated, thank you.
 
