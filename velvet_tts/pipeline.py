@@ -31,7 +31,7 @@ class VelvetVoice:
     ):
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
 
-        if self.device = 'cuda:0':
+        if self.device == 'cuda:0':
             batch_size = 32
             
         self.cache_dir = cache_dir
